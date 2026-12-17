@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Móbile Magazine | Móveis em Abreu e Lima, com entrega e montagem grátis</title>
+<meta name="description" content="Sofás, painéis, mesas, cozinhas e guarda-roupas em Abreu e Lima, PE. Há 35 anos no coração da sua casa. Frete e montagem grátis, consulte localidades. Monte sua casa e peça pelo WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#c52d33">
+<meta property="og:title" content="Móbile Magazine">
+<meta property="og:description" content="Há 35 anos no coração da sua casa. Móveis em Abreu e Lima, PE.">
+<meta property="og:image" content="https://galdinoheitor15-star.github.io/mobile-magazine/img/share.jpg">
+<link rel="icon" href="img/icone.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/hedvig.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/hanken.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css?v=2">
+<link rel="modulepreload" href="vendor/three.module.min.js">
+</head>
+<body>
+<a class="pula" href="#catalogo">Pular para o catálogo</a>
+
+<header class="topo" id="topo">
+  <a class="marca" href="#inicio" aria-label="Móbile Magazine, voltar ao início"><img src="img/logo.svg" width="40" height="35" alt=""><span>móbile magazine</span></a>
+  <nav aria-label="Principal"><a href="#catalogo">Catálogo</a><a href="#montagem">Montagem</a><a href="#avaliacoes">Avaliações</a><a href="#loja">A loja</a></nav>
+  <a class="bt bt-topo" data-zap="Olá, Móbile Magazine! Vim pelo site." href="https://wa.me/5581985949222">WhatsApp</a>
+</header>
+
+<main>
+<section class="inicio" id="inicio">
+  <div class="palco">
+    <canvas id="cena" aria-hidden="true"></canvas>
+    <div class="abertura">
+      <h1>Há 35 anos no coração da sua casa.</h1>
+      <p>Móveis para sala, jantar, cozinha e quarto em Abreu e Lima. Frete e montagem grátis, consulte localidades.</p>
+      <div class="acoes"><a class="bt bt-creme" href="#catalogo">Ver o catálogo</a><button class="bt bt-fio" id="entrar" type="button">Entrar na casa</button></div>
+    </div>
+    <div class="veu" aria-hidden="true"></div>
+    <div class="legendas" aria-hidden="true">
+      <p data-c="sala"><b>Sala</b><span>O sofá abre, o painel sobe, a TV encaixa.</span></p>
+      <p data-c="jantar"><b>Jantar</b><span>Puxe uma cadeira. Aqui cabem seis.</span></p>
+      <p data-c="cozinha"><b>Cozinha</b><span>Cinco peças e cada panela no lugar.</span></p>
+      <p data-c="quarto"><b>Quarto</b><span>Guarda-roupa montado, cama feita.</span></p>
+    </div>
+    <div class="final">
+      <h2>Qual cômodo falta montar?</h2>
+      <div class="portas"></div>
+    </div>
+  </div>
+</section>
+
+<section class="catalogo" id="catalogo">
+  <div class="cat-topo">
+    <h2>O catálogo é a planta da sua casa.</h2>
+    <p>Escolha um móvel e ele entra no cômodo certo. No fim, mande a lista pronta para a loja confirmar preço, cor e entrega.</p>
+  </div>
+  <div class="cat-corpo">
+    <aside class="planta" id="planta" aria-label="Minha casa">
+      <div class="planta-cab"><h3>Minha casa</h3><button class="fecha" type="button" aria-label="Fechar minha casa">×</button></div>
+      <svg id="desenho" viewBox="0 0 340 300" role="group" aria-label="Planta da casa com quatro cômodos"></svg>
+      <ul class="lista" aria-live="polite"></ul>
+      <label class="bairro">Bairro ou cidade da entrega<input id="bairro" type="text" autocomplete="address-level2" placeholder="Ex.: Caetés, Abreu e Lima"></label>
+      <a class="bt bt-cheio" id="envia" target="_blank" rel="noopener" href="https://wa.me/5581985949222">Mandar no WhatsApp</a>
+    </aside>
+    <div class="comodos"></div>
+  </div>
+</section>
+
+<section class="montagem" id="montagem">
+  <figure><img src="img/g/entrega.webp" width="640" height="652" loading="lazy" alt="Entregador da Móbile Magazine, de camisa vermelha, carregando uma caixa de móvel nas costas"></figure>
+  <div class="mont-texto">
+    <h2>Você escolhe. A gente leva e monta.</h2>
+    <p>A equipe da loja entrega e deixa o móvel montado no lugar. O frete e a montagem são grátis nas localidades atendidas.</p>
+    <dl><div><dt>Frete</dt><dd>grátis*</dd></div><div><dt>Montagem</dt><dd>grátis*</dd></div><div><dt>Cartão</dt><dd>até 12x sem juros</dd></div></dl>
+    <form id="cep"><label for="onde">*A sua localidade está na lista? Pergunte agora.</label><div><input id="onde" name="onde" type="text" required autocomplete="address-level2" placeholder="Bairro e cidade"><button class="bt bt-creme" type="submit">Consultar</button></div></form>
+  </div>
+</section>
+
+<section class="parede" id="avaliacoes">
+  <div class="par-topo">
+    <h2>Na parede, quem já comprou.</h2>
+    <div class="nota"></div>
+  </div>
+  <div class="quadros"></div>
+</section>
+
+<section class="loja" id="loja">
+  <figure><img src="img/g/fachada.webp" width="640" height="495" loading="lazy" alt="Letreiro vermelho da Móbile Magazine na fachada da loja"></figure>
+  <div class="loja-texto">
+    <h2>Av. Brasil, 14, no centro de Abreu e Lima.</h2>
+    <p class="aberto" id="aberto"></p>
+    <dl><div><dt>Horário</dt><dd>Segunda a sábado, das 8h às 18h.<br>Domingo, fechado.</dd></div>
+    <div><dt>WhatsApp</dt><dd><a data-zap="Olá, Móbile Magazine! Vim pelo site." href="https://wa.me/5581985949222">(81) 98594-9222</a></dd></div>
+    <div><dt>Telefone</dt><dd><a href="tel:+558135410395">(81) 3541-0395</a></dd></div>
+    <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/mob.magazine" target="_blank" rel="noopener">@mob.magazine</a></dd></div></dl>
+    <a class="bt bt-cheio" id="mapa" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Mobile+Magazine+Av.+Brasil+14+Abreu+e+Lima+PE">Traçar a rota</a>
+  </div>
+</section>
+</main>
+
+<footer class="rodape"><a class="marca" href="#inicio" aria-label="Voltar ao início"><img src="img/logo.svg" width="64" height="56" alt=""><span>móbile magazine</span></a>
+<p>Preços publicados pela loja em 2026, sujeitos a confirmação de valor, cor e estoque. Fotos do Instagram da loja; a casa em 3D é ilustrativa.</p></footer>
+
+<button class="casa-bt" id="abre-casa" type="button" aria-controls="planta" aria-expanded="false"><img src="img/logo.svg" width="26" height="23" alt=""><span>Minha casa</span><b>0</b></button>
+<dialog class="ficha" aria-label="Detalhes do móvel"></dialog>
+<script type="module" src="js/site.js?v=2"></script>
+</body>
+</html>
